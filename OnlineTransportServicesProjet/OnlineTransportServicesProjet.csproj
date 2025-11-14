@@ -1,0 +1,347 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{1334A460-2A71-4904-B98D-216068DB3FC7}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OnlineTransportServicesProjet</RootNamespace>
+    <AssemblyName>OnlineTransportServicesProjet</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44371</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.5.2.7\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Core.5.2.7\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.7\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\TransportData.mdf" />
+    <Content Include="App_Data\TransportData_log.ldf">
+      <DependentUpon>TransportData.mdf</DependentUpon>
+    </Content>
+    <Content Include="Global.asax" />
+    <Content Include="Source\css\style.css" />
+    <Content Include="Source\css\style.min.css" />
+    <Content Include="Source\img\about.jpg" />
+    <Content Include="Source\img\blog-1.jpg" />
+    <Content Include="Source\img\blog-2.jpg" />
+    <Content Include="Source\img\feature.jpg" />
+    <Content Include="Source\img\header.jpg" />
+    <Content Include="Source\img\team-1.jpg" />
+    <Content Include="Source\img\team-2.jpg" />
+    <Content Include="Source\img\team-3.jpg" />
+    <Content Include="Source\img\team-4.jpg" />
+    <Content Include="Source\img\testimonial-1.jpg" />
+    <Content Include="Source\img\testimonial-2.jpg" />
+    <Content Include="Source\img\testimonial-3.jpg" />
+    <Content Include="Source\img\testimonial-4.jpg" />
+    <Content Include="Source\img\user.jpg" />
+    <Content Include="Source\js\main.js" />
+    <Content Include="Source\lib\counterup\counterup.min.js" />
+    <Content Include="Source\lib\easing\easing.js" />
+    <Content Include="Source\lib\easing\easing.min.js" />
+    <Content Include="Source\lib\owlcarousel\assets\ajax-loader.gif" />
+    <Content Include="Source\lib\owlcarousel\assets\owl.carousel.css" />
+    <Content Include="Source\lib\owlcarousel\assets\owl.carousel.min.css" />
+    <Content Include="Source\lib\owlcarousel\assets\owl.theme.default.css" />
+    <Content Include="Source\lib\owlcarousel\assets\owl.theme.default.min.css" />
+    <Content Include="Source\lib\owlcarousel\assets\owl.theme.green.css" />
+    <Content Include="Source\lib\owlcarousel\assets\owl.theme.green.min.css" />
+    <Content Include="Source\lib\owlcarousel\assets\owl.video.play.png" />
+    <Content Include="Source\lib\owlcarousel\owl.carousel.js" />
+    <Content Include="Source\lib\owlcarousel\owl.carousel.min.js" />
+    <Content Include="Source\lib\waypoints\links.php" />
+    <Content Include="Source\lib\waypoints\waypoints.min.js" />
+    <Content Include="Source\mail\contact.js" />
+    <Content Include="Source\mail\contact.php" />
+    <Content Include="Source\mail\jqBootstrapValidation.min.js" />
+    <Content Include="Source\Home.aspx" />
+    <Content Include="Source\About.aspx" />
+    <Content Include="Source\Services.aspx" />
+    <Content Include="Source\Contact.aspx" />
+    <Content Include="Source\Features.aspx" />
+    <Content Include="Source\SignUp.aspx" />
+    <Content Include="Source\Login.aspx" />
+    <Content Include="Source\Request.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\WebApiConfig.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Source\UserPanel.Master.cs">
+      <DependentUpon>UserPanel.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\UserPanel.Master.designer.cs">
+      <DependentUpon>UserPanel.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Source\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Source\About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Source\Services.aspx.cs">
+      <DependentUpon>Services.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\Services.aspx.designer.cs">
+      <DependentUpon>Services.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Source\Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Source\Features.aspx.cs">
+      <DependentUpon>Features.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\Features.aspx.designer.cs">
+      <DependentUpon>Features.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Source\SignUp.aspx.cs">
+      <DependentUpon>SignUp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\SignUp.aspx.designer.cs">
+      <DependentUpon>SignUp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Source\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Source\Request.aspx.cs">
+      <DependentUpon>Request.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Source\Request.aspx.designer.cs">
+      <DependentUpon>Request.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <Content Include="Source\UserPanel.Master" />
+    <Content Include="Source\lib\owlcarousel\LICENSE" />
+    <Content Include="Source\scss\bootstrap\scss\bootstrap-grid.scss" />
+    <Content Include="Source\scss\bootstrap\scss\bootstrap-reboot.scss" />
+    <Content Include="Source\scss\bootstrap\scss\bootstrap.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_alert.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_background-variant.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_badge.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_border-radius.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_box-shadow.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_breakpoints.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_buttons.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_caret.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_clearfix.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_deprecate.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_float.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_forms.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_gradients.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_grid-framework.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_grid.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_hover.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_image.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_list-group.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_lists.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_nav-divider.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_pagination.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_reset-text.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_resize.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_screen-reader.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_size.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_table-row.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_text-emphasis.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_text-hide.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_text-truncate.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_transition.scss" />
+    <Content Include="Source\scss\bootstrap\scss\mixins\_visibility.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_align.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_background.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_borders.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_clearfix.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_display.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_embed.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_flex.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_float.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_interactions.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_overflow.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_position.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_screenreaders.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_shadows.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_sizing.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_spacing.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_stretched-link.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_text.scss" />
+    <Content Include="Source\scss\bootstrap\scss\utilities\_visibility.scss" />
+    <Content Include="Source\scss\bootstrap\scss\vendor\_rfs.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_alert.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_badge.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_breadcrumb.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_button-group.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_buttons.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_card.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_carousel.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_close.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_code.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_custom-forms.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_dropdown.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_forms.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_functions.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_grid.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_images.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_input-group.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_jumbotron.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_list-group.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_media.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_mixins.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_modal.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_nav.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_navbar.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_pagination.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_popover.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_print.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_progress.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_reboot.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_root.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_spinners.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_tables.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_toasts.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_tooltip.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_transitions.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_type.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_utilities.scss" />
+    <Content Include="Source\scss\bootstrap\scss\_variables.scss" />
+    <Content Include="Source\scss\style.scss" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="Models\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>61289</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44371/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
